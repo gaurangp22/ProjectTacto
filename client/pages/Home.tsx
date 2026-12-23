@@ -92,7 +92,7 @@ function Hero() {
           className="font-extrabold leading-[1.08] tracking-[-0.035em] text-[#1a1a17] text-balance"
           style={{ ...display, fontSize: "clamp(2.6rem, 6.6vw, 4.75rem)" }}
         >
-          The first programming language <span className="text-[#a3a39b]">you don't need eyes to learn.</span>
+          Learn to code <span className="text-[#a3a39b]">with your hands and ears.</span>
         </motion.h1>
 
         {/* the tagline, written in Braille, dot by dot */}
